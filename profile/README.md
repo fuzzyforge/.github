@@ -11,7 +11,6 @@
 <p>
   <a href="https://github.com/fuzzyforge"><img src="https://img.shields.io/badge/Open_Source-Apache_2.0-f59e0b?style=flat-square&logo=apache&logoColor=white" alt="Apache 2.0" /></a>
   <a href="https://github.com/orgs/fuzzyforge/packages"><img src="https://img.shields.io/badge/GHCR-Multi--Arch_OCI-38bdf8?style=flat-square&logo=docker&logoColor=white" alt="GHCR Multi-Arch" /></a>
-  <a href="https://www.linkedin.com/in/loris-boiteux-05bb9b36/"><img src="https://img.shields.io/badge/Maintainer-Loris_Boiteux-a78bfa?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
 
 </div>
@@ -54,3 +53,20 @@
 ## 🤝 Contributing
 
 All FuzzyForge projects are open source under the **Apache License 2.0**. Issues, ideas, and Pull Requests are always welcome!
+
+---
+
+## 👥 Contributors
+
+<!-- CONTRIBUTORS:START -->
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/lobtx">
+        <img src="https://github.com/lobtx.png?size=80" width="64" height="64" alt="@lobtx" /><br />
+        <sub><b>@lobtx</b></sub>
+      </a>
+    </td>
+  </tr>
+</table>
+<!-- CONTRIBUTORS:END -->
