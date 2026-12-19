@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <!-- Deep cosmic stoner atmosphere -->
+    <radialGradient id="skyGlow" cx="50%" cy="38%" r="58%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.34"/>
+      <stop offset="35%" stop-color="#7c3aed" stop-opacity="0.22"/>
+      <stop offset="72%" stop-color="#1e1b4b" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0f0f13" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="coronaGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="68%" stop-color="#fbbf24" stop-opacity="0.95"/>
+      <stop offset="82%" stop-color="#f59e0b" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="45%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#c2410c"/>
+    </linearGradient>
+
+    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#7dd3fc"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+
+    <!-- Layered desert mountains -->
+    <linearGradient id="duneFar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3b2667"/>
+      <stop offset="100%" stop-color="#18181b"/>
+    </linearGradient>
+    <linearGradient id="duneMid" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#272038"/>
+      <stop offset="100%" stop-color="#141417"/>
+    </linearGradient>
+
+    <!-- Molten forged anvil facets -->
+    <linearGradient id="anvilTopFace" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="50%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <linearGradient id="anvilBody" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="55%" stop-color="#d97706"/>
+      <stop offset="100%" stop-color="#9a3412"/>
+    </linearGradient>
+    <linearGradient id="anvilShadow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#b45309"/>
+      <stop offset="100%" stop-color="#7c2d12"/>
+    </linearGradient>
+
+    <filter id="fuzzGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="512" height="512" fill="#121216"/>
+  <rect width="512" height="512" fill="url(#skyGlow)"/>
+
+  <!-- Subtle stars in upper cosmic sky -->
+  <g fill="#e4e4e7" opacity="0.55">
+    <circle cx="72" cy="78" r="2"/>
+    <circle cx="118" cy="52" r="1.5"/>
+    <circle cx="436" cy="70" r="2"/>
+    <circle cx="394" cy="46" r="1.5"/>
+    <circle cx="64" cy="186" r="1.5"/>
+    <circle cx="448" cy="176" r="1.8"/>
+  </g>
+
+  <!-- Psychedelic Doom/Stoner Sunburst & Concentric Eclipse Rings -->
+  <g transform="translate(256, 198)">
+    <!-- Soft corona aura -->
+    <circle r="132" fill="url(#coronaGlow)" opacity="0.55"/>
+
+    <!-- Sacred geometric rays (16 rays, alternating long/short) -->
+    <g stroke="#fbbf24" stroke-linecap="round">
+      <!-- 8 primary rays -->
+      <line x1="0" y1="-174" x2="0" y2="-136" stroke-width="3.5" opacity="0.8"/>
+      <line x1="123" y1="-123" x2="96" y2="-96" stroke-width="3.5" opacity="0.75"/>
+      <line x1="174" y1="0" x2="136" y2="0" stroke-width="3.5" opacity="0.7"/>
+      <line x1="-123" y1="-123" x2="-96" y2="-96" stroke-width="3.5" opacity="0.75"/>
+      <line x1="-174" y1="0" x2="-136" y2="0" stroke-width="3.5" opacity="0.7"/>
+      <!-- 6 secondary rays -->
+      <line x1="62" y1="-150" x2="52" y2="-126" stroke-width="2" opacity="0.55"/>
+      <line x1="-62" y1="-150" x2="-52" y2="-126" stroke-width="2" opacity="0.55"/>
+      <line x1="150" y1="-62" x2="126" y2="-52" stroke-width="2" opacity="0.55"/>
+      <line x1="-150" y1="-62" x2="-126" y2="-52" stroke-width="2" opacity="0.55"/>
+    </g>
+
+    <!-- Concentric Sunn O))) / Sleep vibrating rings -->
+    <circle r="158" fill="none" stroke="#a78bfa" stroke-width="2" stroke-dasharray="8 12" opacity="0.5"/>
+    <circle r="134" fill="none" stroke="#a78bfa" stroke-width="2.5" opacity="0.45"/>
+    <circle r="114" fill="none" stroke="#f59e0b" stroke-width="4" opacity="0.65"/>
+    <circle r="96" fill="none" stroke="url(#ringGrad)" stroke-width="9"/>
+
+    <!-- Black Void Eclipse Core -->
+    <circle r="80" fill="#101014" stroke="#fef08a" stroke-width="2.5"/>
+
+    <!-- Inner subtle violet resonance circle -->
+    <circle r="68" fill="none" stroke="#a78bfa" stroke-width="1.2" opacity="0.35"/>
+
+    <!-- Clipped Stoner Fuzz Square Wave pulsing through the eclipse -->
+    <polyline points="-72,0 -56,0 -48,-30 -30,-30 -22,30 -6,30 2,-36 20,-36 28,30 44,30 52,-22 64,-22 72,0"
+              fill="none" stroke="url(#waveGrad)" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#fuzzGlow)"/>
+  </g>
+
+  <!-- Layered Desert Dunes & Distant Monolith Ridge -->
+  <path d="M 0,368 L 76,326 L 154,358 L 256,334 L 366,356 L 444,322 L 512,354 L 512,512 L 0,512 Z" fill="url(#duneFar)" opacity="0.85"/>
+  <path d="M 0,404 Q 128,366 256,388 T 512,380 L 512,512 L 0,512 Z" fill="url(#duneMid)"/>
+  <path d="M 0,442 Q 160,420 320,438 T 512,430 L 512,512 L 0,512 Z" fill="#121216"/>
+
+  <!-- Forged Sparks rising from the anvil toward the eclipse -->
+  <g>
+    <polygon points="186,290 192,299 186,308 180,299" fill="#fef08a"/>
+    <polygon points="326,284 333,294 326,304 319,294" fill="#38bdf8"/>
+    <polygon points="222,270 226,276 222,282 218,276" fill="#a78bfa"/>
+    <polygon points="292,268 296,274 292,280 288,274" fill="#fbbf24"/>
+    <polygon points="154,308 158,313 154,318 150,313" fill="#38bdf8" opacity="0.85"/>
+    <polygon points="360,304 364,309 360,314 356,309" fill="#a78bfa" opacity="0.85"/>
+  </g>
+
+  <!-- Authentic Sculpted Blacksmith Anvil Monolith -->
+  <g>
+    <!-- Ground shadow under anvil -->
+    <ellipse cx="262" cy="454" rx="156" ry="12" fill="#09090b" opacity="0.85"/>
+
+    <!-- Anvil Horn (left tapered point) + Main Face + Heel (right step) -->
+    <path d="M 74,326
+             C 104,322 142,320 174,318
+             L 396,318
+             L 430,324
+             L 418,348
+             L 368,354
+             C 348,358 340,372 344,394
+             L 378,424
+             L 398,424
+             L 406,448
+             L 124,448
+             L 132,424
+             L 152,424
+             L 184,394
+             C 188,372 178,360 154,356
+             C 118,350 92,340 74,326 Z"
+          fill="url(#anvilBody)"/>
+
+    <!-- Molten bright top working table highlight -->
+    <path d="M 78,326 C 110,322 146,320 176,318 L 396,318 L 428,324 L 422,332 L 172,332 C 138,332 104,330 78,326 Z"
+          fill="url(#anvilTopFace)"/>
+
+    <!-- Sculpted shadow facets on waist & arch cutout at base -->
+    <path d="M 184,394 C 188,372 178,360 154,356 L 368,354 C 348,358 340,372 344,394 Z"
+          fill="url(#anvilShadow)" opacity="0.45"/>
+    <!-- Base arch cutout (classic blacksmith anvil silhouette!) -->
+    <path d="M 218,448 Q 265,418 312,448 Z" fill="#121216"/>
+    <!-- Crisp highlight line on base feet -->
+    <rect x="128" y="424" width="274" height="4" rx="2" fill="#fbbf24" opacity="0.55"/>
+
+    <!-- Glowing forged rune emblem in center of anvil waist -->
+    <polygon points="265,346 281,372 265,398 249,372" fill="#121216"/>
+    <polygon points="265,356 274,372 265,388 256,372" fill="#38bdf8" filter="url(#fuzzGlow)"/>
+  </g>
+</svg>
