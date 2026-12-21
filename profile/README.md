@@ -30,7 +30,7 @@
 
 | Project | Description | Links |
 | --- | --- | --- |
-| **[📚 Katalog](https://github.com/fuzzyforge/katalog)** | Self-hosted personal library manager for books, BD, comics, CDs & vinyls — with live camera barcode scanner, Apache Camel multi-source enrichment (BnF, Open Library, Google Books, MusicBrainz, Discogs), and OIDC Passkeys SSO. | [Repository](https://github.com/fuzzyforge/katalog) · [Docs (EN)](https://fuzzyforge.github.io/katalog/) · [Docs (FR)](https://fuzzyforge.github.io/katalog/fr/) |
+| **[📚 Katalog](https://github.com/fuzzyforge/katalog)** | Self-hosted personal library manager for books, BD, comics, CDs & vinyls — with live camera barcode scanner, Apache Camel multi-source enrichment (BnF, Open Library, Google Books, MusicBrainz, Discogs), and OIDC Passkeys SSO. | [Repository](https://github.com/fuzzyforge/katalog) · [Docs (EN)](https://katalog.fuzzyforge.org/) · [Docs (FR)](https://katalog.fuzzyforge.org/fr/) |
 
 ---
 
