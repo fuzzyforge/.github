@@ -57,8 +57,11 @@ All FuzzyForge web apps, landing pages, and documentation sites share a unified 
 Every user-facing feature or architecture change must update:
 1. Both **`README.md` (EN)** and **`README.fr.md` (FR)**.
 2. The project's **Yupiik Minisite** documentation (`<project>-doc/`):
-   - Use the shared FuzzyForge Minisite skin (`fuzzyforge-theme.css` injected via `<customHead>` and `lang-switch.js` defaulting to `data-theme="dark"`).
-   - Reference implementation: [`katalog-doc/src/main/minisite/assets/css/fuzzyforge-theme.css`](https://github.com/fuzzyforge/katalog/blob/master/katalog-doc/src/main/minisite/assets/css/fuzzyforge-theme.css).
+   - Reference the shared theme hosted at **[https://theme.fuzzyforge.org/](https://theme.fuzzyforge.org/)** ([`fuzzyforge/theme`](https://github.com/fuzzyforge/theme)) in `pom.xml` (zero CSS/JS duplication across repos):
+     ```xml
+     <customHead><![CDATA[<link rel="stylesheet" href="https://theme.fuzzyforge.org/minisite.css">]]></customHead>
+     <customScripts><![CDATA[<script src="https://theme.fuzzyforge.org/minisite-lang-switch.js"></script>]]></customScripts>
+     ```
    - Include a link back to `https://fuzzyforge.org/` in the header and footer.
 
 ---
